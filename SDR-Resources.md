@@ -1,7 +1,3 @@
-Welcome to the SDR-Resources wiki!
-
-
-# SDR-Resources
 This is a list of SDR resources for newbies.
 
 If you have questions or suggestions, HMU on twatter.
