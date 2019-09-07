@@ -46,3 +46,6 @@ GMRS repeaters https://mygmrs.com/browse?state=AZ
 
 Amateur APRS (Automatic Packet Reporting System) https://aprs.fi/#!lat=33.5&lng=-112
 
+ADAW: monthly email gives you local club meeting dates. You need to join a local club to get this.
+
+
