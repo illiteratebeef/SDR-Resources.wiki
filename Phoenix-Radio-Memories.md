@@ -1,3 +1,9 @@
+These are the memories I find useful.
+
+Always check that you have privileges on a frequency before transmitting, no exceptions!
+
+
+
 | Receive Frequency | Operating Mode | Name |
 | --- | --- | --- |
 | 146.52 | FM | 2M Calling              |
@@ -52,7 +58,7 @@
 | 445.275 | FM | Matrix YSF             |
 | 449.025 | FM | K7PNX MtroCntr         |
 | 442.2 | FM | K7PNX SMtn               |
-| 448.85 | FM | K7PNX CvCreek           |
+| 448.85 | FM | K7PNX CaveCreek           |
 | 447.1 | FM | K7PNX Far E Mesa         |
 | 446.6 | FM | Glndl K7CAE Wins         |
 | 440.675 | FM | N7OKN Wins             |
@@ -64,14 +70,14 @@
 | 224.2 | FM | WA2DFI 1.25M             |
 | 224.8 | FM | KA7ATV 1.25M             |
 | 224.6 | FM | KD7TKTcondor1.25         |
-| 146.94 | FM | WhtTnks CalLink         |
-| 441.725 | FM | WhtTnk CalLink         |
-| 442.85 | FM | Shaw Phx RimLnk         |
-| 147.36 | FM | W7ARA Ord RimLnk        |
-| 146.86 | FM | UseryMesaMetro          |
-| 146.92 | FM | W7ARA Ord Metro         |
-| 147.24 | FM | Shaw Metro 2M           |
-| 146.76 | FM | Sctsdl Metrolnk         |
+| 146.94 | FM | White Tanks CalLink         |
+| 441.725 | FM | White Tanks CalLink         |
+| 442.85 | FM | Shaw Peak RimLnk         |
+| 147.36 | FM | Mount Ord RimLnk        |
+| 146.86 | FM | Usery Mesa Metrolink          |
+| 146.92 | FM | Mount Ord Metrolink         |
+| 147.24 | FM | Shaw Peak Metrolink           |
+| 146.76 | FM | Scottsdale Metrolnk         |
 | 52.56 | FM | N7NGM 6m                 |
 | 462.5625 | FM | FRS/GMRS 01           |
 | 462.5875 | FM | FRS/GMRS 02           |
@@ -109,16 +115,15 @@
 | 467.875 | FM | Business Gold          |
 | 467.9 | FM | Business Red             |
 | 467.925 | FM | Business Blue          |
-| 462.2 | FM | PV Mall Security         |
-| 27.005 | AM | CB Ch. 04 4x4           |
-| 27.065 | AM | CB Ch. 09 SprBwl        |
+| 27.005 | AM | CB Ch. 04 4x4 off-roading           |
+| 27.065 | AM | CB Ch. 09 Super Bowl        |
 | 27.075 | AM | CB Ch. 10 Region        |
-| 27.085 | AM | CB Ch. 11 SprBwl        |
+| 27.085 | AM | CB Ch. 11 Super Bowl        |
 | 27.115 | AM | CB Ch. 13 RV            |
-| 27.125 | AM | CB Ch. 14 Walkie        |
-| 27.165 | AM | CB Ch. 17 N/S Tr        |
-| 27.185 | AM | CB Ch. 19 E/W Tr        |
-| 27.215 | AM | CB Ch. 21 Region        |
+| 27.125 | AM | CB Ch. 14 Walkie Talkie       |
+| 27.165 | AM | CB Ch. 17 North/South Travel|
+| 27.185 | AM | CB Ch. 19 East/West Travel     |
+| 27.215 | AM | CB Ch. 21 Regional        |
 | 27.385 | FM | CB Ch. 38 SSB CL        |
 | 145.8 | FM Narrow | THE FUCKING ISS   |
 | 145.825 | FM | ISS Packet           |
@@ -144,17 +149,13 @@
 | 145.5 | FM | 2m SSTV Call           |
 | 145.6 | FM | 2m SSTV Call 2         |
 | 144.55 | FM | 2m SSB SSTV Call      |
-| 118.7 | AM | PHX Runway North       |
-| 120.9 | AM | PHX Runway South       |
-| 127.575 | AM | PHX ATIS             |
-| 134.85 | AM | PHX Incidents         |
-| 119.2 | FM | TRACON N Depart        |
-| 128.65 | FM | TRACON N Arrival      |
-| 124.1 | FM | TRACON S Arrival       |
-| 126.8 | FM | TRACON S Depart        |
-| 120.7 | FM | PHXTRA Biltmore        |
-| 123.7 | FM | PHXTRA Tempe           |
-| 147.39 | FM | Payson                |
-| 147.1 | FM | Squaw Peak             |
-| 448.775 | FM | Payson               |
-| 447.475 | FM | Forest Lakes         |
+| 118.7 | AM | Sky Harbor PHX Runway North       |
+| 120.9 | AM | Sky Harbor PHX Runway South       |
+| 127.575 | AM | Sky Harbor PHX ATIS             |
+| 134.85 | AM | Sky Harbor PHX Incidents         |
+| 119.2 | FM | Sky Harbor TRACON N Depart        |
+| 128.65 | FM | Sky Harbor TRACON N Arrival      |
+| 124.1 | FM | Sky Harbor TRACON S Arrival       |
+| 126.8 | FM | Sky Harbor TRACON S Depart        |
+| 120.7 | FM | PHXTRACON Biltmore        |
+| 123.7 | FM | PHXTRACON Tempe           |
