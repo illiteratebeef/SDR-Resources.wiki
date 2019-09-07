@@ -13,12 +13,12 @@ Always check that you have privileges on a frequency before transmitting, no exc
 | 223 | D-Star | 1.25m Ds Calling       |
 | 440 | D-Star | 70cm Ds Calling        |
 | 52.525 | FM | 6M FM Calling           |
-| 50.3 | FM | 6M FM CallingWes          |
+| 50.3 | FM | 6M FM Calling West coast          |
 | 50.4 | AM | 6M AM Calling             |
 | 147.52 | FM | YSF Call                |
 | 147.28 | FM | WA7UID Phoenix          |
 | 146.8 | FM | Phx StJoseph             |
-| 146.64 | FM | Chs EL 2m               |
+| 146.64 | FM | Chase tower EL 2m               |
 | 441.625 | FM | SctsdlAirprt           |
 | 449.525 | FM | Shaw ARA Lnk           |
 | 147.3 | FM | SunCty NY7S              |
@@ -35,13 +35,13 @@ Always check that you have privileges on a frequency before transmitting, no exc
 | 442.7 | FM | WW7B Armory              |
 | 442.925 | FM | N7SKT WhtTnks          |
 | 147.02 | FM | W7BSA Usery             |
-| 147.08 | FM | KG7UN ThmpsnPk          |
+| 147.08 | FM | KG7UN Thompson Peak          |
 | 145.33 | FM | WB7TUJ SE Mesa          |
 | 146.72 | FM | K7DAD W Mesa            |
-| 147.34 | FM | W7MOT Sctsdle           |
-| 147.38 | FM | N7ULY WhtTnks           |
-| 443.05 | FM | W7MOT SMtn              |
-| 444.825 | FM | AJ7T SMtn              |
+| 147.34 | FM | W7MOT Scottsdale          |
+| 147.38 | FM | N7ULY White Tanks           |
+| 443.05 | FM | W7MOT South Mountain              |
+| 444.825 | FM | AJ7T South Mountain              |
 | 442.375 | FM | K7TMP Tempe            |
 | 447.5 | FM | WB7DYG Chndlr            |
 | 145.23 | FM | AF7BJysf                |
