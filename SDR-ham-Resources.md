@@ -1,4 +1,4 @@
-This is a list of SDR resources for newbies.
+This is a list of SDR/ham radio resources for newbies.
 
 If you have questions or suggestions, HMU on twatter/reddit/email.
 
@@ -18,7 +18,15 @@ ADSB (plane tracking) subreddit https://www.reddit.com/r/ADSB/
 
 Signal identification wiki http://www.sigidwiki.com/
 
+Ham Radio Crash Course: Youtube channel reviewing course material for getting your license, digital modes, new radios, etc. https://www.youtube.com/user/hoshnasi
+
 Amateur radio practice test https://www.eham.net/exams/
+
+Echolink software - Allows you to RX/TX on repeaters all around the world! Can listen in on Burning Man hams.
+
+good reference for used radio specs, versions, accessories https://www.universal-radio.com/
+
+
 
 
 # International Space Station/Satellite:
@@ -47,5 +55,19 @@ GMRS repeaters https://mygmrs.com/browse?state=AZ
 Amateur APRS (Automatic Packet Reporting System) https://aprs.fi/#!lat=33.5&lng=-112
 
 ADAW: monthly email gives you local club meeting dates. You need to join a local club to get this.
+
+HamFeastAZ: weekly saturday meet for dinner, very casual and moves around the valley https://groups.io/g/HamfeastAZ
+
+how to use repeaters: http://azrepeaters.net/index.php?n=Main.RepeaterEtiquette
+
+
+Good PHX nets:
+MCECG - W7ARA Metrolink repeaters - emergency net, Mondays 9pm-10pm
+2100 Net - W7ARA Rimlink repeaters - Daily net for chatting, 9pm each day
+SARC Club Net - Superstition Amateur Radio club net, Thursdays  at 7PM on their two linked repeaters
+SARC Fusion Confusion nets - Monday and Friday nets using the Yaesu Fusion digital mode. Casual net. On their two linked repeaters
+
+
+
 
 
