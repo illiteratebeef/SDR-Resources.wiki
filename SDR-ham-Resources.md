@@ -29,7 +29,7 @@ Amateur radio practice test https://www.eham.net/exams/
 
 find exam times & locations: http://www.arrl.org/find-an-amateur-radio-license-exam-session
 
-good reference for used radio specs, versions, accessories https://www.universal-radio.com/
+good reference for used radio/scanner specs, versions, accessories https://www.universal-radio.com/
 
 
 # Once you have a license
