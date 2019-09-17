@@ -2,6 +2,8 @@ This is a list of SDR/ham radio resources for newbies.
 
 If you have questions or suggestions, HMU on twatter/reddit/email.
 
+My Defcon slide deck: https://drive.google.com/open?id=1O7-uKOVMaWfoErjfdoWZ6dsqdG5Nj9vB
+
 
 # SDR References:
 RTL-SDR Installation https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/
@@ -24,6 +26,8 @@ Signal identification wiki http://www.sigidwiki.com/
 Ham Radio Crash Course: Youtube channel reviewing course material for getting your license, digital modes, new radios, etc. https://www.youtube.com/user/hoshnasi
 
 Amateur radio practice test https://www.eham.net/exams/
+
+find exam times & locations: http://www.arrl.org/find-an-amateur-radio-license-exam-session
 
 good reference for used radio specs, versions, accessories https://www.universal-radio.com/
 
