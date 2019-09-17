@@ -23,7 +23,7 @@ Signal identification wiki http://www.sigidwiki.com/
 
 # Getting an Amateur License
 
-Ham Radio Crash Course: Youtube channel reviewing course material for getting your license, digital modes, new radios, etc. https://www.youtube.com/user/hoshnasi
+Ham Radio Crash Course: Youtube channel reviewing course material for getting your license, digital modes, new radios, etc. This playlist goes over every question on the exam: https://www.youtube.com/playlist?list=PL1KAjn5rGhizrj2pYcQ-b3Ufcq53nZ7dj
 
 Amateur radio practice test https://www.eham.net/exams/
 
