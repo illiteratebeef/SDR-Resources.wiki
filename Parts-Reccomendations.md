@@ -1,6 +1,3 @@
-# Still WIP
-
-
 # Handhelds
 ## Kenwood D74:
 <https://www.universal-radio.com/catalog/ht/4074.html>
