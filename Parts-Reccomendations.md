@@ -194,6 +194,8 @@ not huge
 
 ### Cons:
 
+quite stiff
+
 mediocre RX
 
 a little pricy for what it is
@@ -268,6 +270,7 @@ auto tuner is very limited (works for barely off antennas, won't work for tuning
 
 
 # Digital Hotspots
+https://www.ebay.com/itm/122878428117?epid=15021546267
 ## eBay MMDVM PiZero with case
 
 ### Pros:
