@@ -145,7 +145,7 @@ very limited DMR contacts
 max of 16 channels in scan group, analog or digital only not both
 
 
-# HT Antennas
+# Handheld Antennas
 
 ## Super Elastic Signal Stick
 https://signalstuff.com/product/super-elastic-signal-stick/
