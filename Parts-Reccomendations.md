@@ -8,7 +8,7 @@
 
 Very sensitive receive
 
-tri-band (2m, 1.25m, 70cm)
+tri-band (2m, 1.25m, 70cm) very wide RX including shortwave and CB
 
 D-Star digital mode
 
@@ -16,12 +16,21 @@ Great APRS, can bluetooth KISS data to android for full maps
 
 has biggest character display for memories
 
-true dual receive
+Record TX/RX directly to MicroSD
+
+true dual receive (but not duplex)
+
+Menus are decent, but lots of stuff to get through
+
+16-char memory naming
+
 
 ### Cons:
 S-Meter means nothing
 
 not multi-day battery life
+
+Chonky boi
 
 ## Yaesu VX8-DR
 <https://www.universal-radio.com/catalog/ht/0008.html>
@@ -29,13 +38,16 @@ not multi-day battery life
 
 Very sensitive receive
 
-Quad-band (6m, 2m, 1.25m, 70cm)
+Quad-band (6m, 2m, 1.25m, 70cm) very wide RX including shortwave and CB
 
 Very small, pocketable
 
 true dual receive
 
 great screen
+
+16-char memory naming
+
 
 ### Cons:
 
@@ -60,6 +72,8 @@ GPS and APRS are included (but not very good)
 
 volume adjustment procedure can be changed
 
+16-char memory naming
+
 ### cons:
 
 only dual band (2m, 70cm)
@@ -67,6 +81,7 @@ only dual band (2m, 70cm)
 restricted receive
 
 screen is set back and looks less nice than VX8
+
 
 
 
@@ -89,11 +104,11 @@ Is part 95 so can be used on commercial and GMRS with applicable license
 Can be firmware hacked for full DMR database and more amateur modes
 
 
-
-
 ### Cons: 
 
 Only 70cm
+
+crappy chinese fonts, screen looks cheap
 
 Programs like any DMR radio, so a huge pain in the ass
 
@@ -106,7 +121,7 @@ https://www.gigaparts.com/hytera-pd362-dmr-handheld-radio.html
 
 Amazingly sensitive receive
 
-Tiny tiny device
+Tiny, tiny device
 
 MicroUSB rechargable
 
@@ -130,8 +145,61 @@ Hard to find, expensive, or both
 
 very limited DMR contacts
 
-max of 16 channels in scan group
+max of 16 channels in scan group, analog or digital only not both
 
+
+# HT Antennas
+
+## Super Elastic Signal Stick
+https://signalstuff.com/product/super-elastic-signal-stick/
+
+### Pros: 
+
+Ham made, active in the community
+
+lifetime warranty
+
+flexible and springy, can twist up for lower profile
+
+can be customized for band/connector
+
+
+### Cons:
+
+kinda long, will poke you in the eyes
+
+
+
+## Diamong SRH701
+
+https://www.diamondantenna.net/srh701.html
+
+### Pros: 
+
+good RX
+
+not huge
+
+### Cons:
+
+a little pricy for what it is
+
+
+## Maldol MH-511
+
+https://www.theantennafarm.com/catalog/maldol-mh-511-5781
+
+### Pros: 
+
+triband (6m, 2m, 70cm)
+
+not huge
+
+### Cons:
+
+mediocre RX
+
+a little pricy for what it is
 
 
 # 2m/70cm mobiles
@@ -145,14 +213,14 @@ Can connect to computer for virtual repeater capabilities
 
 APRS works well
 
+True dual receive, cross band duplex
+
 
 ### Cons:
 
 Can *NOT* do anything else when using APRS
 
-No dual receive, dual watch is barely functional
-
-receive is restricted
+receive is restricted to 2m/70cm only
 
 Menus suck
 
@@ -199,3 +267,22 @@ wide TX/RX (160m-6m, 100W on all, can also do CB)
 
 auto tuner is very limited (works for barely off antennas, won't work for tuning a gutter or bridge)
 
+
+
+
+# Digital Hotspots
+## eBay MMDVM PiZero with case
+
+### Pros:
+
+reasonably priced
+
+works with all radios
+
+can cross-mode (Use DMR radio for fusion or reverse)
+
+### Cons:
+
+not much to modify
+
+simplex only
