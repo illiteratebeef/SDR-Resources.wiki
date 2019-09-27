@@ -32,7 +32,11 @@ find exam times & locations: http://www.arrl.org/find-an-amateur-radio-license-e
 good reference for used radio/scanner specs, versions, accessories https://www.universal-radio.com/
 
 
-# Where to find/listen to frequencies (you can change location on these pages for your area)
+## Where to find/listen to frequencies (you can change location on these pages for your area)
+
+# Always check that you have privileges on a frequency before transmitting, no exceptions!
+
+
 
 Streaming audio from phoenix area (police, DPS, amateur, etc) https://www.broadcastify.com/listen/ctid/100
 
