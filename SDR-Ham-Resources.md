@@ -32,7 +32,7 @@ find exam times & locations: http://www.arrl.org/find-an-amateur-radio-license-e
 good reference for used radio/scanner specs, versions, accessories https://www.universal-radio.com/
 
 
-# Once you have a license (You can navigate to any other locale on these sites)
+# Where to find/listen to frequencies
 
 Streaming audio from phoenix area (police, DPS, amateur, etc) https://www.broadcastify.com/listen/ctid/100
 
