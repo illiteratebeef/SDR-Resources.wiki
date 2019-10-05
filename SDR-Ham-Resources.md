@@ -8,6 +8,8 @@ My Defcon slide deck: https://drive.google.com/open?id=1O7-uKOVMaWfoErjfdoWZ6dsq
 # SDR References:
 RTL-SDR Installation https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/
 
+Alternative install with community plugins pack & auto driver install: https://www.rtl-sdr.com/sdrsharp-community-plugin-package-now-available/
+
 RTL-SDR antenna usage https://www.rtl-sdr.com/using-our-new-dipole-antenna-kit/
 
 SDR# plugins https://www.rtl-sdr.com/sdrsharp-plugins/
