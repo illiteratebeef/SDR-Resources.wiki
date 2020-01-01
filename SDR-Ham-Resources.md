@@ -4,6 +4,8 @@ If you have questions or suggestions, HMU on twatter/reddit/email.
 
 My Defcon slide deck: https://drive.google.com/open?id=1O7-uKOVMaWfoErjfdoWZ6dsqdG5Nj9vB
 
+My Defcon talk: https://www.youtube.com/watch?v=8FE2EnI6jR4
+
 
 # SDR References:
 RTL-SDR Installation https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/
