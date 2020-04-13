@@ -9,7 +9,7 @@ This is radio or system that doesn't turn your voice into analog radio waves, bu
 
 # How would one use digital radio modes?
 
-If you buy a digital radio and an MMDVM hotspot, you can connect your radio to virtual repeaters over the internet. These virtual repeaters are mostly used by other people with MMDVM devices, but sometimes are linked to big physical repeaters on mountaintops. Accessing these virtual repeaters is also possible by connecting to the digital mountaintop repeaters, and you can usually tell the repeater to connect to specific virtual repeaters. Some modes are cross-compatible with other modes *when used with an MMDVM* but not on normal repeaters. YSF has the most compatibility, but DMR also works with a couple different compatibility modes.
+If you buy a digital radio and an [MMDVM hotspot](https://www.ebay.com/itm/174094509706), you can connect your radio to virtual repeaters over the internet. These virtual repeaters are mostly used by other people with MMDVM devices, but sometimes are linked to big physical repeaters on mountaintops. Accessing these virtual repeaters is also possible by connecting to the digital mountaintop repeaters, and you can usually tell the repeater to connect to specific virtual repeaters. Some modes are cross-compatible with other modes *when used with an MMDVM* but not on normal repeaters. YSF has the most compatibility, but DMR also works with a couple different compatibility modes.
 
 **You should check repeaterbook to see what digital modes are used near you before deciding on a digital mode.** You may decide on a different mode, but it's nice to be able to use local community resources.
 
