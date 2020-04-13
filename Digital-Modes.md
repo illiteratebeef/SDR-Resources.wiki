@@ -13,6 +13,11 @@ If you buy a digital radio and an [MMDVM hotspot](https://www.ebay.com/itm/17409
 
 **You should check repeaterbook to see what digital modes are used near you before deciding on a digital mode.** You may decide on a different mode, but it's nice to be able to use local community resources.
 
+# What is an MMDVM hotspot?
+https://www.youtube.com/watch?v=roQUsBoxbKw
+A hotspot is a raspberry Pi single board computer that connects to your internet over wifi or ethernet that has a 'hat' or secondary circuit board on top that has a low-power radio transmitter. These systems run a linux distro called [pi-star](https://www.pistar.uk/) that connects to digital radio networks and transmits data from the internet to your radio and receives data from your radio to send to the internet. It's basically a 60mw digital-only repeater that you can configure as you please. You can have multiple modes running at once, or have certain modes translated to other modes so that you don't have to buy one of every kind of radio.
+
+
 ## DMR
 
 DMR is historically a mostly commercial digital mode.  Chinese manufacturers are now making cheap DMR radios that are getting more well-rounded and adding amateur-specific features. These radios are still kinda janky and a lot of parts of DMR require dicking around a bunch to get things working.
