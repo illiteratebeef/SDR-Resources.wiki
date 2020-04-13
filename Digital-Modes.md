@@ -13,7 +13,7 @@ If you buy a digital radio and an MMDVM hotspot, you can connect your radio to v
 
 **You should check repeaterbook to see what digital modes are used near you before deciding on a digital mode.** You may decide on a different mode, but it's nice to be able to use local community resources.
 
-# DMR
+## DMR
 
 DMR is historically a mostly commercial digital mode.  Chinese manufacturers are now making cheap DMR radios that are getting more well-rounded and adding amateur-specific features. These radios are still kinda janky and a lot of parts of DMR require dicking around a bunch to get things working.
 
@@ -31,7 +31,7 @@ Depending on your radio, you may also want to program in the DMR ID database. Th
 DMR talkgroups are the virtual repeaters I mentioned earlier, and they are many and varied. There are lots of general chat/ragchew TGs, some more specific ones like weather/emergency response, 4x4 groups, some based on other hobbies, etc. DMR can be like the wild west since the radios can be so cheap. There's lots of bad habits on display and the system that allows the linking (Brandmeister) is volunteer-run and very overworked, so there's very little support.
 
 
- # Yaesu System Fusion (YSF, C4FM, etc)
+## Yaesu System Fusion (YSF, C4FM, etc)
 
 Yaesu radios are generally more expensive and regarded as better put together. This isn't always true, but YSF is widely used in my area and they give good deals to local clubs to get more repeaters out in the wild. YSF is made for amateur radio so there's no workarounds like DMR to adapt it to our use. Radios with GPS will show you how far away (by distance, miles) other people are when you're talking to them.
 
@@ -51,7 +51,7 @@ YSF has multiple levels of things you can connect to. You can use YSF on simplex
 
 YSF is very popular in Japan and other east-Asian countries. There are still some US general calling rooms, but it's mostly used by connecting to local repeater nodes or rooms. You need to check repeaters for nets, how busy they are in general, and if they have any people with similar hobbies to talk about. I don't really see anything like the 4x4 groups or things like that in YSF.
 
-# D-Star (also shows as D*Star)
+## D-Star (also shows as D*Star)
 
 This is a lesser-used mode by mostly Kenwood and Icom radios. This is also big in Japan and has very little US/English-language use. There are some parts that are amazing enhancements to digital radios, and some that are stupid and archaic.
 
