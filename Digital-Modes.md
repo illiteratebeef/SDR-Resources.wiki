@@ -1,5 +1,14 @@
 Here is some information on how digital modes work as well as some pros and cons of the different digital modes based on my experiences.
 
+
+# What is a digital radio mode?
+
+This is radio or system that doesn't turn your voice into analog radio waves, but uses an audio codec to create a digital representation of your voice and sends that data over radio along with other digital data like callsign, radio ID, GPS coordinates, what you're wanting to connect to, text messages, etc. This allows for data to be shown on your screen of who you're talking to, and also increases the range of your radios by the audio still being intelligible much further away. It's only sending ones and zeroes instead of analog values, so is much easier for a radio to hear and decode at large distances. It's also easy to get this data sent out over the internet to increase your range even further.
+
+
+
+# How would one use digital radio modes?
+
 If you buy a digital radio and an MMDVM hotspot, you can connect your radio to virtual repeaters over the internet. These virtual repeaters are mostly used by other people with MMDVM devices, but sometimes are linked to big physical repeaters on mountaintops. Accessing these virtual repeaters is also possible by connecting to the digital mountaintop repeaters, and you can usually tell the repeater to connect to specific virtual repeaters. Some modes are cross-compatible with other modes *when used with an MMDVM* but not on normal repeaters. YSF has the most compatibility, but DMR also works with a couple different compatibility modes.
 
 **You should check repeaterbook to see what digital modes are used near you before deciding on a digital mode.** You may decide on a different mode, but it's nice to be able to use local community resources.
