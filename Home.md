@@ -1,9 +1,10 @@
 Welcome to the SDR-Resources wiki!
 
+Want to learn more about SDR, listening to radio without a licence, or how to get an amateur (or GMRS) license? follow me to [SDR Ham Resources.](https://github.com/illiteratebeef/SDR-Resources/wiki/SDR-Ham-Resources)
+
 Want to learn more about what digital modes are and hear about the differences between types? Check out [Digital Modes.](https://github.com/illiteratebeef/SDR-Resources/wiki/Digital-Modes)
 
 Want to see pros and cons of all the myriad radio and associated gear I've wasted money on? Head over to [Parts Reccomendations.](https://github.com/illiteratebeef/SDR-Resources/wiki/Parts-Reccomendations)
 
 Want to see what memories I use for the Phoenix area? Let your eyes glaze over on [Phoenix Radio Memories!](https://github.com/illiteratebeef/SDR-Resources/wiki/Phoenix-Radio-Memories)
 
-Want to learn more about SDR, listening to radio without a licence, or how to get an amateur (or GMRS) license? follow me to [SDR Ham Resources.](https://github.com/illiteratebeef/SDR-Resources/wiki/SDR-Ham-Resources)
