@@ -1,6 +1,6 @@
 Here is some information on how digital modes work as well as some pros and cons of the different digital modes based on my experiences.
 
-If you buy a digital radio and an MMDVM hotspot, you can connect your radio to virtual repeaters over the internet. These virtual repeaters are mostly used by other people with MMDVM devices, but sometimes are linked to big physical repeaters on mountaintops. Accessing these virtual repeaters is also possible by connecting to the digital mountaintop repeaters, and you can usually tell the repeater to connect to specific virtual repeaters.
+If you buy a digital radio and an MMDVM hotspot, you can connect your radio to virtual repeaters over the internet. These virtual repeaters are mostly used by other people with MMDVM devices, but sometimes are linked to big physical repeaters on mountaintops. Accessing these virtual repeaters is also possible by connecting to the digital mountaintop repeaters, and you can usually tell the repeater to connect to specific virtual repeaters. Some modes are cross-compatible with other modes *when used with an MMDVM* but not on normal repeaters. YSF has the most compatibility, but DMR also works with a couple different compatibility modes.
 
 **You should check repeaterbook to see what digital modes are used near you before deciding on a digital mode.** You may decide on a different mode, but it's nice to be able to use local community resources.
 
@@ -19,7 +19,7 @@ First thing you should do is find someone near you, either by googling or talkin
 Depending on your radio, you may also want to program in the DMR ID database. This allows you to see a callsign, name, and city/state from anyone talking. Most newer radios support this, the database is more than 150k rows, so older radios usually can't me modded to allow this. Some radios also allow firmware modifications or alternate firmwares. These can add tons of features (some that can break stuff) but it's fun if you're the tinkery type.
 
 ### DMR talkgroups (what is there to hear out there?)
-DMR talkgroups are the virtual repeaters I mentioned earlier, and they are many and varied. There are lots of general chat/ragchew TGs, some more specific ones like weather/emergency response, 4x4 groups, some based on other hobbies, etc.
+DMR talkgroups are the virtual repeaters I mentioned earlier, and they are many and varied. There are lots of general chat/ragchew TGs, some more specific ones like weather/emergency response, 4x4 groups, some based on other hobbies, etc. DMR can be like the wild west since the radios can be so cheap. There's lots of bad habits on display and the system that allows the linking (Brandmeister) is volunteer-run and very overworked, so there's very little support.
 
 
  # Yaesu System Fusion (YSF, C4FM, etc)
@@ -35,8 +35,23 @@ Because these radios are amateur-specific, they allow from panel programming and
 
 Most mid-high tier radios also allow you to connect your radio to a computer over USB to turn it into a small repeater (portable digital node mode). You need to [register your radio](https://www.yaesu.com/jp/en/wires-x/regist/index.php) in order to use this mode, and it can take a few days to a week to get it going. 
 
+Yaesu mobile radios have different memories for the A- and B-bands. This can be both nice (switching band to scan a different set of memories) or a pain in the ass (wanting to listen to two different stations in your memories means you have to program all memories to both bands).
+
 ### YSF reflectors (what is there to hear out there?)
 YSF has multiple levels of things you can connect to. You can use YSF on simplex or duplex between two radios without internet. When a radio is connected to the internet through a usb cable and Yaesu's software, you can see a full lost of all nodes (radios running the software and smaller repeaters that only allow limited connections) and rooms (very large spaces allowing many more connections). Connecting to nodes is like going to simplex with the radio on the other side. Connecting to rooms is a bunch of radios/repeaters all connected together.
 
-YSF is very popular in Japan and other east-asian countries. There are still some US general calling rooms, but it's mostly used by connecting to local repeater nodes or rooms. You need to check repeaters for nets, how busy they are in general, and if they have any people with similar hobbies to talk about. I don't really see anything like the 4x4 groups or things like that in YSF.
+YSF is very popular in Japan and other east-Asian countries. There are still some US general calling rooms, but it's mostly used by connecting to local repeater nodes or rooms. You need to check repeaters for nets, how busy they are in general, and if they have any people with similar hobbies to talk about. I don't really see anything like the 4x4 groups or things like that in YSF.
 
+# D-Star (also shows as D*Star)
+
+This is a lesser-used mode by mostly Kenwood and Icom radios. This is also big in Japan and has very little US/English-language use. There are some parts that are amazing enhancements to digital radios, and some that are stupid and archaic.
+
+
+###  Setup
+You need to [register your radio](https://regist.dstargateway.org/instructions/) with a local mountaintop repeater. This can be a huge pain if the repeater owner isn't responsive or you don't have any repeaters near you. This is required so that if someone sends you a message when you're not active on another repeater, it'll go to your 'home' repeater so you'll hopefully see it when you come back online. This took me a couple weeks and a bunch of emails to a bunch of people to try to get my radio set up.
+
+### Programming 
+Programming on D-star is by far the easiest. In the programming software you choose (or RTSystems for compatibility across radios) you just download the latest repeater listings. Most radios only pull digital-repeaters, but some newer ones will pull all analog repeaters too. Then, when you get a GPS location on the radio, it'll show you what repeaters are closest to you.
+
+### d-star reflectors (what is there to hear out there?)
+It's a bit harder to find what reflectors to connect to than the other modes. Mountaintop repeaters are usually auto-connected to their assigned reflector number, though you can ask it to connect to any reflector you want. They're named like YSF000(A/B/C) and you have to remember what numbers go to what. The A/B/C part can be multiple repeaters connected together by the same owner but on different bands. There are some 1.2ghz radios that use d-star and can do some pretty cool (comparatively) high bandwidth data transfer between radios.
