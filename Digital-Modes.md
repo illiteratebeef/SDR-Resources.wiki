@@ -8,7 +8,7 @@ If you buy a digital radio and an MMDVM hotspot, you can connect your radio to v
 
 DMR is historically a mostly commercial digital mode.  Chinese manufacturers are now making cheap DMR radios that are getting more well-rounded and adding amateur-specific features. These radios are still kinda janky and a lot of parts of DMR require dicking around a bunch to get things working.
 
-## Setup
+###  Setup
  You need to [sign up online](https://www.radioid.net/register) with your callsign to get a DMR ID. This ID goes in your radio and hotspot. This is a workaround to get the 100k+ registered amateurs to all have unique identifiers that work with the original DMR spec which only expects 10-200 radios. Once you have your DMR ID in your radios and hotspots, you're ready to go. Sort of.
 
 ## Programming 
