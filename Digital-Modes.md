@@ -24,6 +24,19 @@ DMR talkgroups are the virtual repeaters I mentioned earlier, and they are many 
 
  # Yaesu System Fusion (YSF, C4FM, etc)
 
+Yaesu radios are generally more expensive and regarded as better put together. This isn't always true, but YSF is widely used in my area and they give good deals to local clubs to get more repeaters out in the wild. YSF is made for amateur radio so there's no workarounds like DMR to adapt it to our use. Radios with GPS will show you how far away (by distance, miles) other people are when you're talking to them.
+
 ###  Setup
+When you turn the radio on, you put in your callsign. That's it. YSF doesn't have a central registry like DMR, you just put your callsign in your radio along with a couple characters for IRL name or radio used.
+
 
 ### Programming 
+Because these radios are amateur-specific, they allow from panel programming and VFO. You don't *need* to program a radio with a computer, but I find it easier. Using RTSystems software is very good for amateur-specific radios and allows you to export and import from CSV (repeaterbook) so you don't have to manually do everything. The radio can be set to automatically switch between analog and digital modes, so there's no specific setting needed for digital repeaters. Most mountaintop YSF repeaters also allow analog fallback use, so they can be used without a YSF radio.
+
+Most mid-high tier radios also allow you to connect your radio to a computer over USB to turn it into a small repeater (portable digital node mode). You need to [register your radio](https://www.yaesu.com/jp/en/wires-x/regist/index.php) in order to use this mode, and it can take a few days to a week to get it going. 
+
+### YSF reflectors (what is there to hear out there?)
+YSF has multiple levels of things you can connect to. You can use YSF on simplex or duplex between two radios without internet. When a radio is connected to the internet through a usb cable and Yaesu's software, you can see a full lost of all nodes (radios running the software and smaller repeaters that only allow limited connections) and rooms (very large spaces allowing many more connections). Connecting to nodes is like going to simplex with the radio on the other side. Connecting to rooms is a bunch of radios/repeaters all connected together.
+
+YSF is very popular in Japan and other east-asian countries. There are still some US general calling rooms, but it's mostly used by connecting to local repeater nodes or rooms. You need to check repeaters for nets, how busy they are in general, and if they have any people with similar hobbies to talk about. I don't really see anything like the 4x4 groups or things like that in YSF.
+
