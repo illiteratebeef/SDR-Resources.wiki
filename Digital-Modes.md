@@ -22,4 +22,8 @@ Depending on your radio, you may also want to program in the DMR ID database. Th
 DMR talkgroups are the virtual repeaters I mentioned earlier, and they are many and varied. There are lots of general chat/ragchew TGs, some more specific ones like weather/emergency response, 4x4 groups, some based on other hobbies, etc.
 
 
- 
+ # Yaesu System Fusion (YSF, C4FM, etc)
+
+###  Setup
+
+### Programming 
