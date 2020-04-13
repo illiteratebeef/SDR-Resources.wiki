@@ -206,13 +206,13 @@ a little pricy for what it is
 https://www.universal-radio.com/catalog/fm_txvrs/0100.html
 ### Pros:
 
+Good receive sensitivity
+
 GPS speed on main screen
 
 Can connect to computer for virtual repeater capabilities
 
 APRS works well
-
-True dual receive, cross band duplex
 
 
 ### Cons:
@@ -225,6 +225,8 @@ Menus suck
 
 only dual band (2m, 70cm)
 
+Speaker volume is fine for a shack, but very quiet for a car, even with ext speaker
+
 Tiny character limit for memories (8 char)
 
 ## Yaesu FTM-400XDR:
@@ -232,11 +234,15 @@ Tiny character limit for memories (8 char)
 
 ### Pros:
 
-True dual receive
+True dual receive (can listen to two stations at once)
+
+Will do cross-band duplex (transmit on 2m while receiving on 70cm, or the opposite)
 
 Can connect to computer for virtual repeater capabilities
 
 APRS works well
+
+shows altitude graph over time from GPS
 
 
 ### Cons:
