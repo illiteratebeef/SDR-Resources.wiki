@@ -23,7 +23,8 @@ I have this setup to allow only the antenna to be outside. The pi and SDR are in
 
 [ADSB-X Image (currently 1.0.9)](https://www.adsbexchange.com/how-to-feed/adsbx-custom-pi-image/  )
 
-Config files for [Lat/Lon/Alt](https://github.com/illiteratebeef/SDR-Resources/blob/master/adsb-config.txt), and [wifi creds.](https://github.com/illiteratebeef/SDR-Resources/blob/master/wpa_supplicant.conf)
+Config files for [Lat/Lon/Alt](https://github.com/illiteratebeef/SDR-Resources/blob/master/adsb-config.txt), and [wifi creds.](https://github.com/illiteratebeef/SDR-Resources/blob/master/wpa_supplicant.conf)   
+(important changes required are denoted in all caps)
 
 
 ### Installing image:
