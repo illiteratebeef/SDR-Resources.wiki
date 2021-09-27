@@ -32,7 +32,7 @@ After installing Etcher, open it, connect and select your SD card, select the AD
 After the image has been flashed, you should have a new drive on your computer with lots of assorted files. Modify the adsb-config.txt and wpa_supplicants.conf files and drop them into the top level directory on the drive.  
 Eject the SD card, put it in the pi, and plug everything in.  
 Log into your router using the URL and credentials on the router. Look for a way to identify devices connected to wifi on your router. It should be named "adsbexchange". Write down the IP address given, then put it into a browser.  
-Selecting "1090 (default)" is the normal overview map, selecting layers top-right-ish lets you change the mapping used and add weather radar. Important keyboard shortcuts are "T" for tracks (shows track for all aircraft you're seeing), and "P" for persistance (shows planes and tracks after they've gone out of view).
+Selecting "1090 (default)" is the real-time overview map, selecting layers top-right-ish lets you change the mapping used and add weather radar. Important keyboard shortcuts are "T" for tracks (shows track for all aircraft you're seeing), and "P" for persistence (shows planes and tracks after they've gone out of view).
 
 
 
