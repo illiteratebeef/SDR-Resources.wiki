@@ -8,3 +8,6 @@ Want to see pros and cons of all the myriad radio and associated gear I've waste
 
 Want to see what memories I use for the Phoenix area? Let your eyes glaze over on [Phoenix Radio Memories!](https://github.com/illiteratebeef/SDR-Resources/wiki/Phoenix-Radio-Memories)
 
+My Defcon slide deck: https://drive.google.com/open?id=1O7-uKOVMaWfoErjfdoWZ6dsqdG5Nj9vB
+
+My Defcon talk: https://www.youtube.com/watch?v=8FE2EnI6jR4
